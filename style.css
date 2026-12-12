@@ -1,0 +1,102 @@
+/* Word Counter - responsive styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #1f2937;
+    background: linear-gradient(135deg, #e0e7ff, #f5f3ff 55%, #dbeafe);
+}
+
+.container {
+    width: min(100%, 720px);
+    padding: 36px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 18px;
+    box-shadow: 0 18px 45px rgba(31, 41, 55, 0.12);
+}
+
+.container h2 {
+    margin-bottom: 28px;
+    color: #4338ca;
+    font-size: 2rem;
+    text-align: center;
+}
+
+.main p {
+    margin-bottom: 12px;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+#textarea {
+    display: block;
+    width: 100%;
+    min-height: 220px;
+    padding: 16px;
+    resize: vertical;
+    border: 2px solid #d1d5db;
+    border-radius: 12px;
+    outline: none;
+    color: #111827;
+    background: #f9fafb;
+    font: inherit;
+    line-height: 1.6;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+#textarea::placeholder {
+    color: #9ca3af;
+}
+
+#textarea:focus {
+    border-color: #6366f1;
+    background: #ffffff;
+    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.14);
+}
+
+#char {
+    margin-top: 22px;
+    padding: 16px;
+    border-radius: 10px;
+    background: #eef2ff;
+    color: #374151;
+    text-align: center;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+#char b {
+    color: #4338ca;
+}
+
+#char .highlight {
+    color: #0f766e;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 16px;
+    }
+
+    .container {
+        padding: 24px 18px;
+    }
+
+    .container h2 {
+        font-size: 1.65rem;
+    }
+
+    #textarea {
+        min-height: 190px;
+    }
+}
